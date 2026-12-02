@@ -18,3 +18,12 @@
 ![alt text](img/8.png)
 ![alt text](img/9.png)
 ![alt text](img/10.png)
+
+6º Añadir a la migración el campo rol y añadirlo al modelo
+![alt text](img/11.png)
+![alt text](img/12.png)
+![alt text](img/13.png)
+![alt text](img/14.png)
+![alt text](img/15.png)
+![alt text](img/16.png)
+![alt text](img/17.png)
