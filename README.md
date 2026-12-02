@@ -13,5 +13,8 @@
 ![alt text](img/5.png)
 ![alt text](img/6.png)
 
-5º Instalamos laravel/ui, el damos permisos y comprobamos la página
+5º Instalamos laravel/ui, hacemos la autentificación de bootstrap, le damos permisos y comprobamos la página. Como me daba error he tenido que hacer una migracion<br>
 ![alt text](img/7.png)
+![alt text](img/8.png)
+![alt text](img/9.png)
+![alt text](img/10.png)
